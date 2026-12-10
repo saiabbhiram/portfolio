@@ -1,6 +1,5 @@
 import type { Metadata } from 'next';
 import { PROFILE } from '@/data/portfolio';
-// @ts-expect-error Next.js handles global CSS imports at runtime.
 import './globals.css';
 
 export const metadata: Metadata = {
