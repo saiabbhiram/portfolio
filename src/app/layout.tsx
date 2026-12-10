@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { PROFILE } from '@/data/portfolio';
+// @ts-expect-error Next.js handles global CSS imports at runtime.
 import './globals.css';
 
 export const metadata: Metadata = {
@@ -57,14 +58,14 @@ export const metadata: Metadata = {
   },
   icons: {
     icon: [
-      { url: '/fav/favicon.svg?v=2', type: 'image/svg+xml' },
-      { url: '/fav/favicon.ico?v=2', sizes: 'any' },
-      { url: '/fav/favicon-32x32.png?v=2', sizes: '32x32', type: 'image/png' },
-      { url: '/fav/favicon-16x16.png?v=2', sizes: '16x16', type: 'image/png' },
+      { url: '/portfolio/fav/favicon.svg?v=2', type: 'image/svg+xml' },
+      { url: '/portfolio/fav/favicon.ico?v=2', sizes: 'any' },
+      { url: '/portfolio/fav/favicon-32x32.png?v=2', sizes: '32x32', type: 'image/png' },
+      { url: '/portfolio/fav/favicon-16x16.png?v=2', sizes: '16x16', type: 'image/png' },
     ],
-    apple: '/fav/apple-touch-icon.png?v=2',
+    apple: '/portfolio/fav/apple-touch-icon.png?v=2',
   },
-  manifest: '/fav/site.webmanifest?v=2',
+  manifest: '/portfolio/fav/site.webmanifest?v=2',
 };
 
 const jsonLd = {
@@ -136,14 +137,14 @@ export default function RootLayout({
         <link rel="me" href={PROFILE.github} />
         <link
           rel="preload"
-          href="/fonts/space-grotesk-var.woff2"
+          href="/portfolio/fonts/space-grotesk-var.woff2"
           as="font"
           type="font/woff2"
           crossOrigin="anonymous"
         />
         <link
           rel="preload"
-          href="/fonts/jetbrains-mono-var.woff2"
+          href="/portfolio/fonts/jetbrains-mono-var.woff2"
           as="font"
           type="font/woff2"
           crossOrigin="anonymous"

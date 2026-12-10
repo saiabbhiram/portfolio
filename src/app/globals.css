@@ -6,7 +6,7 @@
   font-style: normal;
   font-weight: 300 700;
   font-display: swap;
-  src: url('/fonts/space-grotesk-var.woff2') format('woff2');
+  src: url('/portfolio/fonts/space-grotesk-var.woff2') format('woff2');
 }
 
 @font-face {
@@ -14,7 +14,7 @@
   font-style: normal;
   font-weight: 100 800;
   font-display: swap;
-  src: url('/fonts/jetbrains-mono-var.woff2') format('woff2');
+  src: url('/portfolio/fonts/jetbrains-mono-var.woff2') format('woff2');
 }
 
 /* ── 1. Tokens ──────────────────────────────────────────────── */

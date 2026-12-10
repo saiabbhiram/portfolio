@@ -71,11 +71,11 @@ export const PROFILE = {
   headline: 'Building reliable infrastructure. Automating deployments. Simplifying operations.',
   heroIntro:
     "I'm an aspiring DevOps and Cloud Engineer passionate about cloud infrastructure, CI/CD automation, containerization, and infrastructure as code — building scalable deployment workflows that make software delivery faster, reliable, and repeatable.",
-  website: 'https://saiabbhiram-portfolio.vercel.app',
+  website: 'https://saiabbhiram.github.io/portfolio',
   email: 'saiabbhiram@gmail.com',
   github: 'https://github.com/saiabbhiram',
   linkedin: 'https://www.linkedin.com/in/sai-abbhiram-valupadasu-5ba262443/',
-  photo: '/images/profile.png',
+  photo: '/portfolio/images/profile.png',
 } as const;
 
 export const MARQUEE_ITEMS: string[] = [
