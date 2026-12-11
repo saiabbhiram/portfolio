@@ -179,7 +179,17 @@ export const PROJECTS: ProjectItem[] = [
     repoLabel: 'GitHub repo',
   },
   {
-    index: '02',
+  index: '02',
+  title: 'FoodieHub – Full-Stack Food Ordering & CI/CD Platform',
+  tag: 'Full-Stack · DevOps · Cloud Deployment',
+  description:
+    'Developed and deployed a full-stack food ordering application with automated CI/CD pipelines using Jenkins, Docker, AWS EC2, RDS MySQL, and Nginx.',
+  stack: ['React', 'Vite', 'Tailwind CSS', 'Node.js', 'Express', 'MySQL', 'Docker', 'Jenkins', 'AWS EC2', 'AWS RDS', 'Nginx'],
+  repoUrl: 'YOUR_FOODIEHUB_GITHUB_REPOSITORY_URL',
+  repoLabel: 'GitHub repo',
+},
+  {
+    index: '03',
     title: 'Railway Ticket Reservation – CI/CD',
     tag: 'AWS · Automation',
     description:
@@ -189,7 +199,17 @@ export const PROJECTS: ProjectItem[] = [
     repoLabel: 'GitHub repo',
   },
   {
-    index: '03',
+    index: '04',
+    title: 'EduPulse – React CI/CD Pipeline Automation',
+    tag: 'CI/CD · Web Delivery',
+    description:
+      'Automated React application build and deployment pipeline using Jenkins, GitHub, Linux, and Nginx.',
+    stack: ['Jenkins', 'GitHub', 'Node.js', 'Nginx'],
+    repoUrl: 'https://github.com/saiabbhiram/edupulse',
+    repoLabel: 'GitHub repo',
+  },
+  {
+    index: '05',
     title: 'Spring Boot CI/CD Demo',
     tag: 'Containers · Java',
     description:
@@ -199,7 +219,7 @@ export const PROJECTS: ProjectItem[] = [
     repoLabel: 'GitHub repo',
   },
   {
-    index: '04',
+    index: '06',
     title: 'Django CI/CD Demo',
     tag: 'Python · Pipeline',
     description:
@@ -208,16 +228,7 @@ export const PROJECTS: ProjectItem[] = [
     repoUrl: 'https://github.com/saiabbhiram/django-CI-CD-demo',
     repoLabel: 'GitHub repo',
   },
-  {
-    index: '05',
-    title: 'EduPulse – React CI/CD Pipeline Automation',
-    tag: 'CI/CD · Web Delivery',
-    description:
-      'Automated React application build and deployment pipeline using Jenkins, GitHub, Linux, and Nginx.',
-    stack: ['Jenkins', 'GitHub', 'Node.js', 'Nginx'],
-    repoUrl: 'https://github.com/saiabbhiram/edupulse',
-    repoLabel: 'GitHub repo',
-  },
+  
   
   /*{
     index: '06',
