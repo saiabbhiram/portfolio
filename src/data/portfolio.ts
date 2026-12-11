@@ -158,21 +158,6 @@ export const EXPERIENCES: ExperienceItem[] = [
     ],
     chips: ['Jenkins', 'GitHub Webhooks', 'AWS EC2', 'Docker', 'Nginx', 'Maven', 'Bash'],
   },
-  {
-    tag: 'release/operations',
-    company: 'Writer Corporation',
-    period: 'Client: Axis Bank · Auto Loan Department',
-    role: 'Data Operations Associate',
-    current: false,
-    summary:
-      'Worked with Excel and internal CRM systems for high-volume data operations, processing and maintaining customer and loan-related records with strict operational accuracy.',
-    highlightPhrase: '98%+ operational data accuracy',
-    bullets: [
-      'Processed and maintained customer and automobile loan records across Excel and internal CRM systems.',
-      'Focused on data accuracy, validation, and operational efficiency, consistently maintaining over 98% accuracy.',
-    ],
-    chips: ['Data Operations', '98%+ Accuracy', 'Excel', 'Internal CRM', 'Axis Bank Process'],
-  },
 ];
 
 export const IMPACT_STATS = [
@@ -185,12 +170,12 @@ export const IMPACT_STATS = [
 export const PROJECTS: ProjectItem[] = [
   {
     index: '01',
-    title: 'EduPulse – React CI/CD Pipeline Automation',
-    tag: 'CI/CD · Web Delivery',
+    title: 'CineBook – Movie Ticket Booking',
+    tag: 'Docker · Full-Stack',
     description:
-      'Automated React application build and deployment pipeline using Jenkins, GitHub, Linux, and Nginx.',
-    stack: ['Jenkins', 'GitHub', 'Node.js', 'Nginx'],
-    repoUrl: 'https://github.com/saiabbhiram/edupulse',
+      'Full-stack movie ticket booking application backed by a MySQL database and Docker-based deployment work.',
+    stack: ['Node.js', 'MySQL', 'Docker', 'AWS'],
+    repoUrl: 'https://github.com/saiabbhiram/movie-ticket-booking-app',
     repoLabel: 'GitHub repo',
   },
   {
@@ -225,15 +210,16 @@ export const PROJECTS: ProjectItem[] = [
   },
   {
     index: '05',
-    title: 'CineBook – Movie Ticket Booking',
-    tag: 'Docker · Full-Stack',
+    title: 'EduPulse – React CI/CD Pipeline Automation',
+    tag: 'CI/CD · Web Delivery',
     description:
-      'Full-stack movie ticket booking application backed by a MySQL database and Docker-based deployment work.',
-    stack: ['Node.js', 'MySQL', 'Docker', 'AWS'],
-    repoUrl: 'https://github.com/saiabbhiram/movie-ticket-booking-app',
+      'Automated React application build and deployment pipeline using Jenkins, GitHub, Linux, and Nginx.',
+    stack: ['Jenkins', 'GitHub', 'Node.js', 'Nginx'],
+    repoUrl: 'https://github.com/saiabbhiram/edupulse',
     repoLabel: 'GitHub repo',
   },
-  {
+  
+  /*{
     index: '06',
     title: 'LibraMindAI – Semantic Book Search',
     tag: 'AI · Vector Search',
@@ -242,7 +228,7 @@ export const PROJECTS: ProjectItem[] = [
     stack: ['Python', 'Ollama', 'ChromaDB', 'Embeddings'],
     repoUrl: 'https://github.com/saiabbhiram',
     repoLabel: 'GitHub profile',
-  },
+  },*/
 ];
 
 export const STACK_YAML: StackEntry[] = [
